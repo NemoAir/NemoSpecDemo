@@ -5,7 +5,7 @@
   "description": "TODO: Add long description of the pod here.",
   "homepage": "https://github.com/wangjie/NemoSpecDemo",
   "license": {
-    "type": "MIT",
+    "type": "LicenseRef-MITNC-1.0",
     "file": "LICENSE"
   },
   "authors": {
